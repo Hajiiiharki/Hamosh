@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hano Tech Professional</title>
+    <style>
+        /* فۆنتێکی کوردی ستاندارد و جوان */
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;700&display=swap');
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background: radial-gradient(circle, #1a1a2e 0%, #16213e 100%);
+            font-family: 'Noto Sans Arabic', Tahoma, sans-serif;
+            color: white;
+            overflow: hidden;
+        }
+
+        .main-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border-radius: 30px;
+            padding: 50px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+            text-align: center;
+            position: relative;
+            max-width: 600px;
+            width: 90%;
+        }
+
+        /* چوارچێوەی ناوی سەرەوە */
+        .header-frame {
+            border: 2px solid #00d2ff;
+            padding: 15px 30px;
+            border-radius: 15px;
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 40px;
+            background: rgba(0, 210, 255, 0.1);
+            box-shadow: 0 0 20px rgba(0, 210, 255, 0.2);
+        }
+
+        .hano-title {
+            font-size: 35px;
+            font-weight: 800;
+            background: linear-gradient(45deg, #00d2ff, #3a7bd5, #00d2ff);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shine 3s linear infinite;
+        }
+
+        /* چوارچێوەی دەقەکە */
+        .text-frame {
+            border-right: 4px solid #3a7bd5;
+            border-left: 4px solid #3a7bd5;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 10px;
+            position: relative;
+        }
+
+        .message {
+            font-size: 22px;
+            line-height: 1.8;
+            color: #e0e0e0;
+            margin: 0;
+            font-weight: 500;
+        }
+
+        /* جوڵەی ئیمۆجییەکان */
+        .floating-emoji {
+            display: inline-block;
+            font-size: 40px;
+            animation: float 2s ease-in-out infinite;
+        }
+
+        .tech-icon {
+            font-size: 50px;
+            margin-top: 20px;
+            display: block;
+            animation: pulse 1.5s infinite;
+        }
+
+        /* ئەنیمەیشنەکان */
+        @keyframes shine {
+            to { background-position: 200% center; }
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0); }
+            50% { transform: translateY(-10px) rotate(10deg); }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.1); opacity: 1; }
+            100% { transform: scale(1); opacity: 0.8; }
+        }
+
+        /* پاشبنەمای جوڵاو بۆ IT */
+        .bg-dots {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            background-image: radial-gradient(#ffffff22 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-dots"></div>
+
+    <div class="main-card">
+        <div class="header-frame">
+            <span class="floating-emoji">👩🏻‍💻</span>
+            <div class="hano-title">Hano Tech</div>
+        </div>
+
+        <div class="text-frame">
+            <p class="message">
+                سڵاو، تۆ کەسێکی تێگەیشتووی...<br>
+                هیوادەخوازم ببیتە کەسێکی زیرەک و پڕۆفیشناڵ.
+            </p>
+        </div>
+
+        <div class="tech-icon">💻 🚀 ⚡</div>
+    </div>
+</body>
+</html>
